@@ -1,0 +1,20 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+Libr-AI/
+
+# Cache e arquivos temporários Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ferramentas e ambientes locais
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+
+dataset/
